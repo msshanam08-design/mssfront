@@ -1,0 +1,174 @@
+/* Reset */
+
+*{
+  margin: 0;
+  padding: 0;
+  
+
+  
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  box-sizing:border-box;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.3);
+  z-index:-1;
+}
+.flex-center{
+  display:flex;
+
+.auth-container{
+  display:flex;
+  justify-content: flex-end;
+}
+}
+.center-page {
+  min-height: 100vh;
+  display: flex;
+ 
+  flex-direction: column;
+}
+button,
+.btn {
+  display: flex;
+
+  margin: 10px auto;
+  cursor: pointer;
+}
+
+#root {
+  display:block;
+}
+/* Background for entire project */
+
+body{
+    
+  text-align: center;
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  text-align: center;
+}
+
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url("https://images.unsplash.com/photo-1441986300917-64674bd600d8");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb{
+  background: gray;
+  border-radius: 10px;
+}
+
+/* Forms */
+
+form{
+  width: 100%;
+}
+
+/* Bootstrap Cards */
+
+.card{
+  transition: 0.3s ease;
+}
+
+.card:hover{
+  transform: translateY(-5px);
+}
+
+/* Product Cards */
+
+.box{
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.4);
+  border-radius: 20px;
+}
+
+/* Images */
+
+img{
+  max-width: 100%;
+  display: block;
+}
+
+
+/* Centered Forms */
+
+.auth-container{
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-box{
+  width: 700px;
+  background: rgba(255,255,255,0.95);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.4);
+}
+
+/* Payment Popup */
+
+.popup-box{
+  width: 500px;
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.5);
+}
+
+/* Admin Order Cards */
+
+.order-card{
+  width: 300px;
+  height: 350px;
+  overflow-y: auto;
+}
+
+div[style*='display:flex']{
+    flex-direction : column;
+  }
+
+  .card{
+    width:"";
+    margin: 10px auto;
+  }
+/* Responsive */
+
+@media (max-width: 768px){
+
+  .auth-box{
+    width: 95%;
+  }
+
+  .popup-box{
+    width: 95%;
+  }
+
+  
+}
